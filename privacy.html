@@ -84,21 +84,22 @@ listening activity.</li>
 <li><strong>Stored on your device:</strong> library metadata (track names, source references,
 durations) and cover images in the app's private storage; recently streamed audio may be cached in
 the app's cache directory; your account email and source settings are stored encrypted in
-app-private storage protected by the Android Keystore. OAuth access tokens are kept in memory only
-and are not written to disk.</li>
-<li><strong>Retention and deletion:</strong> this data stays on your device until you remove the
-source or uninstall the app. Removing the source deletes its library entries and cached covers;
-clearing the app's storage removes everything.</li>
+app-private storage protected by the Android Keystore. Melupo Music holds Google Drive access
+tokens in memory for API requests.</li>
+<li><strong>Retention and deletion:</strong> disconnecting a source removes its saved connection
+details. Library entries, covers, and downloaded copies may remain on your device. You can
+permanently clear a disconnected source to delete its local library entries and in-app downloads.
+Clearing the app's storage removes its private local data, including cached content. Files you
+export to another location are managed separately.</li>
 <li><strong>Revoking access:</strong> you can revoke Melupo's access at any time at
 <a href="https://myaccount.google.com/permissions" rel="noopener">myaccount.google.com/permissions</a>,
-or by disconnecting the source in the app, which also offers to revoke the granted access.</li>
+or by choosing the revoke-access action for the Google Drive account in the app.</li>
 </ul>
 <p>Melupo's use of information received from Google APIs adheres to the
 <a href="https://developers.google.com/terms/api-services-user-data-policy" rel="noopener">Google API
-Services User Data Policy</a>, including the Limited Use requirements. We do not use Google user
-data for advertising, and we do not sell it or transfer it to third parties, except as necessary to
-provide the playback feature you requested, to comply with the law, or as part of a merger,
-acquisition or sale of assets with notice to you.</p>
+Services User Data Policy</a>, including the Limited Use requirements. Melupo Music uses Google
+Drive data for the library and playback features you choose. It processes this data on your
+device and sends the Drive requests needed for these features directly to Google over HTTPS.</p>
 
 <h2>2. What we do not do</h2>
 <ul>
@@ -163,21 +164,22 @@ Jellyfin/Emby или поддерживаемое облако, такое ка�
 <li><strong>Что хранится на устройстве:</strong> метаданные медиатеки (названия, ссылки на
 источники, длительность) и обложки — в приватном хранилище приложения; недавно воспроизведённое
 аудио может кэшироваться в кэш-каталоге приложения; адрес аккаунта и настройки источника хранятся
-в зашифрованном виде в приватном хранилище, защищённом Android Keystore. Токены доступа OAuth
-хранятся только в памяти и не записываются на диск.</li>
-<li><strong>Хранение и удаление:</strong> данные остаются на устройстве, пока вы не удалите источник
-или приложение. Удаление источника удаляет его записи в медиатеке и кэш обложек; очистка данных
-приложения удаляет всё.</li>
+в зашифрованном виде в приватном хранилище, защищённом Android Keystore. Melupo Music держит
+токены доступа Google Drive в оперативной памяти для запросов к API.</li>
+<li><strong>Хранение и удаление:</strong> при отключении источника удаляются сохранённые данные
+подключения. Записи медиатеки, обложки и загруженные копии могут остаться на устройстве.
+Чтобы удалить записи медиатеки и файлы, загруженные в приложении, можно окончательно очистить
+отключённый источник. Очистка хранилища приложения удаляет его локальные данные, включая кэш.
+Файлы, экспортированные в другое место, удаляются отдельно.</li>
 <li><strong>Отзыв доступа:</strong> вы можете отозвать доступ Melupo в любой момент на странице
 <a href="https://myaccount.google.com/permissions" rel="noopener">myaccount.google.com/permissions</a>
-или отключив источник в приложении — при этом также предлагается отозвать доступ.</li>
+или с помощью действия отзыва доступа для аккаунта Google Drive в приложении.</li>
 </ul>
 <p>Использование Melupo информации, полученной через API Google, соответствует
 <a href="https://developers.google.com/terms/api-services-user-data-policy" rel="noopener">Политике
-использования данных API Google</a>, включая требования Limited Use. Мы не используем данные
-пользователей Google для рекламы и не продаём их и не передаём третьим лицам, кроме случаев,
-необходимых для предоставления запрошенной вами функции воспроизведения, соблюдения закона или
-в рамках слияния, поглощения или продажи активов с уведомлением вас.</p>
+использования данных API Google</a>, включая требования Limited Use. Melupo Music использует
+данные Google Drive для выбранных вами функций медиатеки и воспроизведения. Приложение
+обрабатывает эти данные на устройстве и отправляет необходимые запросы напрямую в Google по HTTPS.</p>
 
 <h2>2. Чего мы не делаем</h2>
 <ul>
